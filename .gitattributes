@@ -1,0 +1,2 @@
+# Store every text file with LF line endings, on every OS (git detects binary files such as photos and fonts itself).
+* text=auto eol=lf

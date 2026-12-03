@@ -1,0 +1,614 @@
+{
+  "id": "bangkok",
+  "name": "Bangkok",
+  "country": "Thailand",
+  "blurb": "Temples, rivers, night markets and traffic that is a hazard on its own. The Cornucopia sits at the Grand Palace.",
+  "startZone": "grand_palace",
+  "zones": [
+    {
+      "id": "grand_palace",
+      "name": "Grand Palace",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "wat_arun",
+        "khao_san",
+        "yaowarat",
+        "mbk",
+        "chao_phraya"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "mango_rice",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "midday_heat",
+          "name": "Midday Heat",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 45,
+      "y": 50
+    },
+    {
+      "id": "wat_arun",
+      "name": "Wat Arun",
+      "terrain": [
+        "high-ground"
+      ],
+      "adjacent": [
+        "grand_palace",
+        "chao_phraya",
+        "khao_san"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "muay_wraps",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "steep_temple_stairs",
+          "name": "Steep Temple Stairs",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 22,
+      "y": 55
+    },
+    {
+      "id": "chao_phraya",
+      "name": "Chao Phraya River",
+      "terrain": [
+        "water"
+      ],
+      "adjacent": [
+        "grand_palace",
+        "wat_arun",
+        "yaowarat"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "mango_rice",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "longtail_boat_wake",
+          "name": "Longtail Boat Wake",
+          "chance": 0.14,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 30,
+      "y": 82
+    },
+    {
+      "id": "chatuchak",
+      "name": "Chatuchak Market",
+      "terrain": [
+        "dense",
+        "urban"
+      ],
+      "adjacent": [
+        "khao_san",
+        "mbk"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "tuktuk_wrench",
+          "weight": 3
+        },
+        {
+          "item": "mango_rice",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "collapsing_stall",
+          "name": "Collapsing Stall",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 62,
+      "y": 14
+    },
+    {
+      "id": "khao_san",
+      "name": "Khao San Road",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "grand_palace",
+        "wat_arun",
+        "chatuchak"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "muay_wraps",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "bucket_party_stampede",
+          "name": "Bucket Party Stampede",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 38,
+      "y": 22
+    },
+    {
+      "id": "lumpini",
+      "name": "Lumpini Park",
+      "terrain": [
+        "forest",
+        "open"
+      ],
+      "adjacent": [
+        "mbk",
+        "yaowarat"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "muay_wraps",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "monitor_lizard",
+          "name": "Monitor Lizard",
+          "chance": 0.14,
+          "damage": [
+            8,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 78,
+      "y": 62
+    },
+    {
+      "id": "mbk",
+      "name": "MBK Center",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "grand_palace",
+        "chatuchak",
+        "lumpini"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "tuktuk_wrench",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "escalator_malfunction",
+          "name": "Escalator Malfunction",
+          "chance": 0.08,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 74,
+      "y": 36
+    },
+    {
+      "id": "yaowarat",
+      "name": "Yaowarat Chinatown",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "grand_palace",
+        "lumpini",
+        "chao_phraya"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "mango_rice",
+          "weight": 3
+        },
+        {
+          "item": "tuktuk_wrench",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "wok_fire_flare_up",
+          "name": "Wok Fire Flare-up",
+          "chance": 0.12,
+          "damage": [
+            8,
+            15
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 56,
+      "y": 80
+    }
+  ]
+}

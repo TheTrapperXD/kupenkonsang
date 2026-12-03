@@ -1,0 +1,13 @@
+name = "kupenkonsang-narrator"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Any Claude model id. Default: Claude Opus 5.5.
+ANTHROPIC_MODEL = "claude-opus-5-5"
+# Browser origins allowed to call /narrate (scheme + host, no path).
+ALLOWED_ORIGINS = "https://thetrapperxd.github.io,http://localhost:5173,http://localhost:4173"
+
+# The API key is a SECRET, never put it here:
+#   npx wrangler secret put ANTHROPIC_API_KEY

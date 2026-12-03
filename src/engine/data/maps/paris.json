@@ -1,0 +1,538 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "country": "France",
+  "blurb": "Iron, stone and bones below the streets. The Cornucopia is bolted beneath the Eiffel Tower.",
+  "startZone": "eiffel",
+  "zones": [
+    {
+      "id": "eiffel",
+      "name": "Eiffel Tower",
+      "terrain": [
+        "high-ground",
+        "open"
+      ],
+      "adjacent": [
+        "louvre",
+        "seine",
+        "champs",
+        "catacombs"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "baguette",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "falling_rivet",
+          "name": "Falling Rivet",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 34,
+      "y": 54
+    },
+    {
+      "id": "louvre",
+      "name": "The Louvre",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "eiffel",
+        "notre_dame",
+        "montmartre",
+        "champs"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "croissant",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "glass_pyramid_shards",
+          "name": "Glass Pyramid Shards",
+          "chance": 0.08,
+          "damage": [
+            8,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 60,
+      "y": 40
+    },
+    {
+      "id": "notre_dame",
+      "name": "Notre-Dame",
+      "terrain": [
+        "indoor",
+        "high-ground"
+      ],
+      "adjacent": [
+        "louvre",
+        "seine",
+        "catacombs"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "baguette",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "gargoyle_debris",
+          "name": "Gargoyle Debris",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 74,
+      "y": 62
+    },
+    {
+      "id": "catacombs",
+      "name": "The Catacombs",
+      "terrain": [
+        "underground",
+        "dense"
+      ],
+      "adjacent": [
+        "eiffel",
+        "notre_dame",
+        "seine"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "croissant",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "ossuary_cave_in",
+          "name": "Ossuary Cave-in",
+          "chance": 0.12,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 54,
+      "y": 88
+    },
+    {
+      "id": "montmartre",
+      "name": "Montmartre & Sacré-Cœur",
+      "terrain": [
+        "high-ground",
+        "urban"
+      ],
+      "adjacent": [
+        "louvre",
+        "champs"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "croissant",
+          "weight": 3
+        },
+        {
+          "item": "baguette",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "runaway_funicular",
+          "name": "Runaway Funicular",
+          "chance": 0.08,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 56,
+      "y": 10
+    },
+    {
+      "id": "seine",
+      "name": "Banks of the Seine",
+      "terrain": [
+        "water",
+        "open"
+      ],
+      "adjacent": [
+        "eiffel",
+        "notre_dame",
+        "catacombs"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "baguette",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "strong_current",
+          "name": "Strong Current",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 44,
+      "y": 72
+    },
+    {
+      "id": "champs",
+      "name": "Champs-Élysées & Arc de Triomphe",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "eiffel",
+        "louvre",
+        "montmartre"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "croissant",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "roundabout_chaos",
+          "name": "Roundabout Chaos",
+          "chance": 0.14,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 22,
+      "y": 24
+    }
+  ]
+}

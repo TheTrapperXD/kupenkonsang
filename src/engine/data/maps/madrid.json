@@ -1,0 +1,537 @@
+{
+  "id": "madrid",
+  "name": "Madrid",
+  "country": "Spain",
+  "blurb": "Royal palaces, grand avenues and the home of 15 Champions League titles. The Cornucopia sits on the Bernabéu pitch.",
+  "startZone": "bernabeu",
+  "zones": [
+    {
+      "id": "bernabeu",
+      "name": "Santiago Bernabéu",
+      "terrain": [
+        "open",
+        "urban"
+      ],
+      "adjacent": [
+        "sol",
+        "gran_via",
+        "las_ventas",
+        "retiro",
+        "royal_palace"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "jamon",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "retractable_roof_rumble",
+          "name": "Retractable Roof Rumble",
+          "chance": 0.08,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 40
+    },
+    {
+      "id": "sol",
+      "name": "Puerta del Sol",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "bernabeu",
+        "prado",
+        "royal_palace"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "jamon",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "new_year_crowd_surge",
+          "name": "New Year Crowd Surge",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 48,
+      "y": 68
+    },
+    {
+      "id": "prado",
+      "name": "Museo del Prado",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "sol",
+        "retiro"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "matador_cape",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "falling_gilded_frame",
+          "name": "Falling Gilded Frame",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 72,
+      "y": 74
+    },
+    {
+      "id": "retiro",
+      "name": "El Retiro Park",
+      "terrain": [
+        "forest",
+        "water"
+      ],
+      "adjacent": [
+        "bernabeu",
+        "prado",
+        "las_ventas"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "jamon",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "rowboat_capsize",
+          "name": "Rowboat Capsize",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 84,
+      "y": 46
+    },
+    {
+      "id": "royal_palace",
+      "name": "Royal Palace",
+      "terrain": [
+        "indoor",
+        "high-ground"
+      ],
+      "adjacent": [
+        "bernabeu",
+        "sol",
+        "gran_via"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "matador_cape",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "chandelier_drop",
+          "name": "Chandelier Drop",
+          "chance": 0.08,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 18,
+      "y": 60
+    },
+    {
+      "id": "gran_via",
+      "name": "Gran Vía",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "bernabeu",
+        "royal_palace",
+        "las_ventas"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "jamon",
+          "weight": 3
+        },
+        {
+          "item": "matador_cape",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "heatwave",
+          "name": "Heatwave",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 30,
+      "y": 22
+    },
+    {
+      "id": "las_ventas",
+      "name": "Las Ventas Bullring",
+      "terrain": [
+        "open"
+      ],
+      "adjacent": [
+        "bernabeu",
+        "retiro",
+        "gran_via"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "matador_cape",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "runaway_bull",
+          "name": "Runaway Bull",
+          "chance": 0.16,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 78,
+      "y": 14
+    }
+  ]
+}

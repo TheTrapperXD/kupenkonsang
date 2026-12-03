@@ -1,0 +1,635 @@
+{
+  "id": "sydney",
+  "name": "Sydney",
+  "country": "Australia",
+  "blurb": "Harbour, beaches and wildlife that wants a word. The Cornucopia sits on the Opera House steps.",
+  "startZone": "opera_house",
+  "zones": [
+    {
+      "id": "opera_house",
+      "name": "Sydney Opera House",
+      "terrain": [
+        "indoor",
+        "open"
+      ],
+      "adjacent": [
+        "harbour_bridge",
+        "circular_quay",
+        "botanic",
+        "the_rocks",
+        "taronga"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "vegemite",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "sail_tile_slip",
+          "name": "Sail Tile Slip",
+          "chance": 0.08,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 44
+    },
+    {
+      "id": "harbour_bridge",
+      "name": "Harbour Bridge",
+      "terrain": [
+        "high-ground",
+        "water"
+      ],
+      "adjacent": [
+        "opera_house",
+        "circular_quay",
+        "blue_mountains"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "boomerang",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "bridge_climb_gust",
+          "name": "Bridge Climb Gust",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 38,
+      "y": 18
+    },
+    {
+      "id": "bondi",
+      "name": "Bondi Beach",
+      "terrain": [
+        "water",
+        "open"
+      ],
+      "adjacent": [
+        "taronga",
+        "botanic"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "surfboard",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "rip_current",
+          "name": "Rip Current",
+          "chance": 0.14,
+          "damage": [
+            8,
+            15
+          ]
+        },
+        {
+          "id": "sunburn",
+          "name": "Sunburn",
+          "chance": 0.1,
+          "damage": [
+            4,
+            8
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 88,
+      "y": 66
+    },
+    {
+      "id": "circular_quay",
+      "name": "Circular Quay",
+      "terrain": [
+        "urban",
+        "water"
+      ],
+      "adjacent": [
+        "opera_house",
+        "harbour_bridge",
+        "botanic"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "vegemite",
+          "weight": 3
+        },
+        {
+          "item": "boomerang",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "seagull_raid",
+          "name": "Seagull Raid",
+          "chance": 0.14,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 62,
+      "y": 22
+    },
+    {
+      "id": "botanic",
+      "name": "Royal Botanic Garden",
+      "terrain": [
+        "forest",
+        "open"
+      ],
+      "adjacent": [
+        "opera_house",
+        "bondi",
+        "circular_quay"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "vegemite",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "magpie_swoop",
+          "name": "Magpie Swoop",
+          "chance": 0.16,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 72,
+      "y": 48
+    },
+    {
+      "id": "blue_mountains",
+      "name": "Blue Mountains",
+      "terrain": [
+        "forest",
+        "high-ground"
+      ],
+      "adjacent": [
+        "harbour_bridge",
+        "the_rocks"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "boomerang",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "bushfire_smoke",
+          "name": "Bushfire Smoke",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        },
+        {
+          "id": "drop_bear",
+          "name": "Drop Bear",
+          "chance": 0.06,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 10,
+      "y": 40
+    },
+    {
+      "id": "the_rocks",
+      "name": "The Rocks",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "opera_house",
+        "blue_mountains",
+        "taronga"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "surfboard",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "cobblestone_tumble",
+          "name": "Cobblestone Tumble",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 28,
+      "y": 66
+    },
+    {
+      "id": "taronga",
+      "name": "Taronga Zoo",
+      "terrain": [
+        "dense",
+        "forest"
+      ],
+      "adjacent": [
+        "opera_house",
+        "the_rocks",
+        "bondi"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "boomerang",
+          "weight": 3
+        },
+        {
+          "item": "surfboard",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "funnel_web_spider",
+          "name": "Funnel-Web Spider",
+          "chance": 0.12,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 56,
+      "y": 84
+    }
+  ]
+}

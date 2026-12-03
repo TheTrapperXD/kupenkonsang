@@ -1,0 +1,536 @@
+{
+  "id": "tokyo",
+  "name": "Tokyo",
+  "country": "Japan",
+  "blurb": "Neon crossings, quiet shrines and towers of steel. The Cornucopia lands in the middle of Shibuya Crossing.",
+  "startZone": "shibuya",
+  "zones": [
+    {
+      "id": "shibuya",
+      "name": "Shibuya Crossing",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "tokyo_tower",
+        "akihabara",
+        "meiji",
+        "tsukiji"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "bento",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "rush_hour_scramble",
+          "name": "Rush-Hour Scramble",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 42,
+      "y": 54
+    },
+    {
+      "id": "tokyo_tower",
+      "name": "Tokyo Tower",
+      "terrain": [
+        "high-ground"
+      ],
+      "adjacent": [
+        "shibuya",
+        "tsukiji"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "shinai",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "antenna_lightning",
+          "name": "Antenna Lightning",
+          "chance": 0.08,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 84
+    },
+    {
+      "id": "akihabara",
+      "name": "Akihabara",
+      "terrain": [
+        "urban",
+        "dense",
+        "indoor"
+      ],
+      "adjacent": [
+        "shibuya",
+        "senso_ji",
+        "skytree",
+        "meiji"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "bento",
+          "weight": 3
+        },
+        {
+          "item": "shinai",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "vending_machine_topple",
+          "name": "Vending Machine Topple",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 64,
+      "y": 24
+    },
+    {
+      "id": "senso_ji",
+      "name": "Senso-ji Temple",
+      "terrain": [
+        "indoor",
+        "open"
+      ],
+      "adjacent": [
+        "akihabara",
+        "skytree"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "bento",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "incense_smoke_choke",
+          "name": "Incense Smoke Choke",
+          "chance": 0.1,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 84,
+      "y": 12
+    },
+    {
+      "id": "meiji",
+      "name": "Meiji Shrine Forest",
+      "terrain": [
+        "forest",
+        "dense"
+      ],
+      "adjacent": [
+        "shibuya",
+        "akihabara"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "shinai",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "crow_attack",
+          "name": "Crow Attack",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 16,
+      "y": 34
+    },
+    {
+      "id": "tsukiji",
+      "name": "Tsukiji Outer Market",
+      "terrain": [
+        "dense",
+        "water"
+      ],
+      "adjacent": [
+        "shibuya",
+        "skytree",
+        "tokyo_tower"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "bento",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "runaway_fish_cart",
+          "name": "Runaway Fish Cart",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 78,
+      "y": 66
+    },
+    {
+      "id": "skytree",
+      "name": "Tokyo Skytree",
+      "terrain": [
+        "high-ground"
+      ],
+      "adjacent": [
+        "akihabara",
+        "senso_ji",
+        "tsukiji"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "shinai",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "earthquake_tremor",
+          "name": "Earthquake Tremor",
+          "chance": 0.1,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 92,
+      "y": 40
+    }
+  ]
+}

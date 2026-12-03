@@ -1,0 +1,551 @@
+{
+  "id": "amazon",
+  "name": "The Amazon",
+  "country": "Brazil",
+  "blurb": "Rivers, canopy and a whole lot of things that bite. The arena centres on the Meeting of the Waters near Manaus.",
+  "startZone": "meeting",
+  "zones": [
+    {
+      "id": "meeting",
+      "name": "Meeting of the Waters",
+      "terrain": [
+        "water",
+        "open"
+      ],
+      "adjacent": [
+        "teatro",
+        "canopy",
+        "igapo",
+        "anavilhanas",
+        "mamiraua",
+        "rionegro"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "acai",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "piranha_swarm",
+          "name": "Piranha Swarm",
+          "chance": 0.12,
+          "damage": [
+            8,
+            15
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 50
+    },
+    {
+      "id": "teatro",
+      "name": "Teatro Amazonas",
+      "terrain": [
+        "indoor",
+        "urban"
+      ],
+      "adjacent": [
+        "meeting",
+        "canopy",
+        "igapo"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "acai",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "collapsing_balcony",
+          "name": "Collapsing Balcony",
+          "chance": 0.08,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 28,
+      "y": 22
+    },
+    {
+      "id": "canopy",
+      "name": "Canopy Walkway",
+      "terrain": [
+        "forest",
+        "high-ground"
+      ],
+      "adjacent": [
+        "meeting",
+        "teatro",
+        "rionegro"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "blowgun",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "snapping_rope_bridge",
+          "name": "Snapping Rope Bridge",
+          "chance": 0.12,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 72,
+      "y": 20
+    },
+    {
+      "id": "igapo",
+      "name": "Flooded Igapó Forest",
+      "terrain": [
+        "water",
+        "dense",
+        "forest"
+      ],
+      "adjacent": [
+        "meeting",
+        "teatro",
+        "anavilhanas"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "machete_vine",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "caiman_ambush",
+          "name": "Caiman Ambush",
+          "chance": 0.14,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 18,
+      "y": 58
+    },
+    {
+      "id": "anavilhanas",
+      "name": "Anavilhanas Archipelago",
+      "terrain": [
+        "water",
+        "forest"
+      ],
+      "adjacent": [
+        "meeting",
+        "igapo",
+        "mamiraua"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "acai",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "sudden_tropical_storm",
+          "name": "Sudden Tropical Storm",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 42,
+      "y": 84
+    },
+    {
+      "id": "mamiraua",
+      "name": "Mamirauá Reserve",
+      "terrain": [
+        "dense",
+        "forest"
+      ],
+      "adjacent": [
+        "meeting",
+        "anavilhanas",
+        "rionegro"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "blowgun",
+          "weight": 3
+        },
+        {
+          "item": "machete_vine",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "poison_dart_frog",
+          "name": "Poison Dart Frog",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        },
+        {
+          "id": "jaguar_prowl",
+          "name": "Jaguar Prowl",
+          "chance": 0.08,
+          "damage": [
+            12,
+            20
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 78,
+      "y": 72
+    },
+    {
+      "id": "rionegro",
+      "name": "Rio Negro Riverbank",
+      "terrain": [
+        "open",
+        "water"
+      ],
+      "adjacent": [
+        "meeting",
+        "mamiraua",
+        "canopy"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "machete_vine",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "mosquito_cloud",
+          "name": "Mosquito Cloud",
+          "chance": 0.16,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 88,
+      "y": 44
+    }
+  ]
+}

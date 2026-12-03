@@ -1,0 +1,620 @@
+{
+  "id": "lasvegas",
+  "name": "Las Vegas",
+  "country": "USA",
+  "blurb": "Neon, casinos and the Mojave all around. The Cornucopia is parked in the middle of the Strip.",
+  "startZone": "strip",
+  "zones": [
+    {
+      "id": "strip",
+      "name": "The Strip",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "bellagio",
+        "caesars",
+        "strat",
+        "sphere",
+        "welcome_sign"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "poker_chips",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "runaway_limo",
+          "name": "Runaway Limo",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 50
+    },
+    {
+      "id": "bellagio",
+      "name": "Bellagio Fountains",
+      "terrain": [
+        "water",
+        "open"
+      ],
+      "adjacent": [
+        "strip",
+        "caesars",
+        "red_rock"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "elvis_cape",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "fountain_show_blast",
+          "name": "Fountain Show Blast",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 32,
+      "y": 40
+    },
+    {
+      "id": "caesars",
+      "name": "Caesars Palace Casino",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "strip",
+        "bellagio",
+        "welcome_sign"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "poker_chips",
+          "weight": 3
+        },
+        {
+          "item": "elvis_cape",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "jackpot_coin_avalanche",
+          "name": "Jackpot Coin Avalanche",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 28,
+      "y": 66
+    },
+    {
+      "id": "strat",
+      "name": "The STRAT Tower",
+      "terrain": [
+        "high-ground",
+        "indoor"
+      ],
+      "adjacent": [
+        "strip",
+        "red_rock",
+        "fremont"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "poker_chips",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "thrill_ride_malfunction",
+          "name": "Thrill Ride Malfunction",
+          "chance": 0.08,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 10
+    },
+    {
+      "id": "fremont",
+      "name": "Fremont Street",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "strat",
+        "sphere"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "elvis_cape",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "zipline_snap",
+          "name": "Zipline Snap",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 76,
+      "y": 18
+    },
+    {
+      "id": "sphere",
+      "name": "The Sphere",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "strip",
+        "fremont",
+        "welcome_sign"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "poker_chips",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "blinding_light_show",
+          "name": "Blinding Light Show",
+          "chance": 0.12,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 76,
+      "y": 56
+    },
+    {
+      "id": "red_rock",
+      "name": "Red Rock Canyon",
+      "terrain": [
+        "desert",
+        "open"
+      ],
+      "adjacent": [
+        "bellagio",
+        "strat"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "poker_chips",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "desert_heat",
+          "name": "Desert Heat",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        },
+        {
+          "id": "rattlesnake",
+          "name": "Rattlesnake",
+          "chance": 0.08,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 10,
+      "y": 28
+    },
+    {
+      "id": "welcome_sign",
+      "name": "Welcome to Fabulous Las Vegas Sign",
+      "terrain": [
+        "desert",
+        "open"
+      ],
+      "adjacent": [
+        "strip",
+        "sphere",
+        "caesars"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "elvis_cape",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "dust_devil",
+          "name": "Dust Devil",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 55,
+      "y": 88
+    }
+  ]
+}

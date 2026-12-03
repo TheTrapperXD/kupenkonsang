@@ -1,0 +1,547 @@
+{
+  "id": "cairo",
+  "name": "Cairo",
+  "country": "Egypt",
+  "blurb": "Ancient stone, open desert and a bustling bazaar. The Cornucopia waits at the foot of the Pyramids of Giza.",
+  "startZone": "giza",
+  "zones": [
+    {
+      "id": "giza",
+      "name": "Pyramids of Giza",
+      "terrain": [
+        "desert",
+        "open"
+      ],
+      "adjacent": [
+        "sphinx",
+        "nile",
+        "saqqara",
+        "citadel",
+        "museum"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "khopesh",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "sandstorm",
+          "name": "Sandstorm",
+          "chance": 0.14,
+          "damage": [
+            8,
+            15
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 48,
+      "y": 55
+    },
+    {
+      "id": "sphinx",
+      "name": "Great Sphinx",
+      "terrain": [
+        "desert",
+        "high-ground"
+      ],
+      "adjacent": [
+        "giza",
+        "saqqara",
+        "citadel"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "scarab",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "heatstroke",
+          "name": "Heatstroke",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 30,
+      "y": 76
+    },
+    {
+      "id": "nile",
+      "name": "Nile Corniche",
+      "terrain": [
+        "water",
+        "urban"
+      ],
+      "adjacent": [
+        "giza",
+        "museum",
+        "khan"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "scarab",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "felucca_capsizes",
+          "name": "Felucca Capsizes",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 66,
+      "y": 36
+    },
+    {
+      "id": "khan",
+      "name": "Khan el-Khalili Bazaar",
+      "terrain": [
+        "dense",
+        "urban"
+      ],
+      "adjacent": [
+        "nile",
+        "citadel",
+        "museum"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "khopesh",
+          "weight": 3
+        },
+        {
+          "item": "scarab",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "lantern_avalanche",
+          "name": "Lantern Avalanche",
+          "chance": 0.1,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 84,
+      "y": 18
+    },
+    {
+      "id": "citadel",
+      "name": "Saladin Citadel",
+      "terrain": [
+        "high-ground",
+        "indoor"
+      ],
+      "adjacent": [
+        "giza",
+        "khan",
+        "sphinx"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "khopesh",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "crumbling_rampart",
+          "name": "Crumbling Rampart",
+          "chance": 0.1,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 86,
+      "y": 58
+    },
+    {
+      "id": "museum",
+      "name": "Egyptian Museum",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "giza",
+        "nile",
+        "khan"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "scarab",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "cursed_sarcophagus",
+          "name": "Cursed Sarcophagus",
+          "chance": 0.08,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 54,
+      "y": 14
+    },
+    {
+      "id": "saqqara",
+      "name": "Saqqara Step Pyramid",
+      "terrain": [
+        "desert",
+        "underground"
+      ],
+      "adjacent": [
+        "giza",
+        "sphinx"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "khopesh",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "scorpion_nest",
+          "name": "Scorpion Nest",
+          "chance": 0.14,
+          "damage": [
+            8,
+            15
+          ]
+        },
+        {
+          "id": "tomb_collapse",
+          "name": "Tomb Collapse",
+          "chance": 0.06,
+          "damage": [
+            12,
+            20
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 16,
+      "y": 38
+    }
+  ]
+}

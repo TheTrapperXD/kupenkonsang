@@ -1,0 +1,616 @@
+{
+  "id": "newyork",
+  "name": "New York",
+  "country": "USA",
+  "blurb": "The city that never sleeps — so neither do the tributes. The Cornucopia drops into Times Square.",
+  "startZone": "times_square",
+  "zones": [
+    {
+      "id": "times_square",
+      "name": "Times Square",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "central_park",
+        "empire",
+        "subway",
+        "met",
+        "wall_street"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "bagel",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "billboard_short_circuit",
+          "name": "Billboard Short Circuit",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 48
+    },
+    {
+      "id": "central_park",
+      "name": "Central Park",
+      "terrain": [
+        "forest",
+        "open"
+      ],
+      "adjacent": [
+        "times_square",
+        "met",
+        "subway"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "bagel",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "aggressive_pigeons",
+          "name": "Aggressive Pigeons",
+          "chance": 0.14,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 55,
+      "y": 12
+    },
+    {
+      "id": "empire",
+      "name": "Empire State Building",
+      "terrain": [
+        "high-ground",
+        "indoor"
+      ],
+      "adjacent": [
+        "times_square",
+        "brooklyn_bridge"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "subway_rail",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "elevator_freefall",
+          "name": "Elevator Freefall",
+          "chance": 0.08,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 44,
+      "y": 70
+    },
+    {
+      "id": "subway",
+      "name": "Subway Tunnels",
+      "terrain": [
+        "underground"
+      ],
+      "adjacent": [
+        "times_square",
+        "central_park",
+        "liberty"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "subway_rail",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "rat_king",
+          "name": "Rat King",
+          "chance": 0.14,
+          "damage": [
+            8,
+            14
+          ]
+        },
+        {
+          "id": "third_rail_spark",
+          "name": "Third Rail Spark",
+          "chance": 0.06,
+          "damage": [
+            12,
+            20
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 22,
+      "y": 44
+    },
+    {
+      "id": "brooklyn_bridge",
+      "name": "Brooklyn Bridge",
+      "terrain": [
+        "water",
+        "high-ground"
+      ],
+      "adjacent": [
+        "empire",
+        "wall_street",
+        "liberty"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "bagel",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "gale_gust",
+          "name": "Gale Gust",
+          "chance": 0.12,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 62,
+      "y": 90
+    },
+    {
+      "id": "liberty",
+      "name": "Statue of Liberty",
+      "terrain": [
+        "water",
+        "high-ground"
+      ],
+      "adjacent": [
+        "subway",
+        "brooklyn_bridge"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "subway_rail",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "harbor_chop",
+          "name": "Harbor Chop",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 18,
+      "y": 86
+    },
+    {
+      "id": "met",
+      "name": "The Met",
+      "terrain": [
+        "indoor"
+      ],
+      "adjacent": [
+        "times_square",
+        "central_park",
+        "wall_street"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "bagel",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "toppling_armor_display",
+          "name": "Toppling Armor Display",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 82,
+      "y": 24
+    },
+    {
+      "id": "wall_street",
+      "name": "Wall Street",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "times_square",
+        "brooklyn_bridge",
+        "met"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "subway_rail",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "charging_bull_statue",
+          "name": "Charging Bull Statue",
+          "chance": 0.1,
+          "damage": [
+            8,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 82,
+      "y": 68
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+worker/node_modules/
+# Cloudflare Wrangler state and local secrets, wherever wrangler is run
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
+*.tsbuildinfo

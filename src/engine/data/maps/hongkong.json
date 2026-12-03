@@ -1,0 +1,612 @@
+{
+  "id": "hongkong",
+  "name": "Hong Kong",
+  "country": "SAR of China",
+  "blurb": "Skyscrapers, harbour, neon and mountains. The Cornucopia floats on a barge in Victoria Harbour.",
+  "startZone": "victoria_harbour",
+  "zones": [
+    {
+      "id": "victoria_harbour",
+      "name": "Victoria Harbour",
+      "terrain": [
+        "water",
+        "open"
+      ],
+      "adjacent": [
+        "tst",
+        "lan_kwai",
+        "mtr",
+        "the_peak",
+        "big_buddha"
+      ],
+      "lootTier": 3,
+      "loot": [
+        {
+          "item": "dim_sum",
+          "weight": 3
+        },
+        {
+          "item": "trident",
+          "weight": 2
+        },
+        {
+          "item": "compound_bow",
+          "weight": 2
+        },
+        {
+          "item": "katana",
+          "weight": 2
+        },
+        {
+          "item": "riot_shield",
+          "weight": 2
+        },
+        {
+          "item": "medkit",
+          "weight": 2
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "star_ferry_wake",
+          "name": "Star Ferry Wake",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 50,
+      "y": 55
+    },
+    {
+      "id": "the_peak",
+      "name": "Victoria Peak",
+      "terrain": [
+        "high-ground",
+        "forest"
+      ],
+      "adjacent": [
+        "victoria_harbour",
+        "lan_kwai",
+        "tst"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "neon_baton",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "tram_brake_failure",
+          "name": "Tram Brake Failure",
+          "chance": 0.08,
+          "damage": [
+            10,
+            16
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 28,
+      "y": 30
+    },
+    {
+      "id": "tst",
+      "name": "Tsim Sha Tsui Promenade",
+      "terrain": [
+        "urban",
+        "open"
+      ],
+      "adjacent": [
+        "victoria_harbour",
+        "the_peak",
+        "mongkok",
+        "mtr"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "dim_sum",
+          "weight": 3
+        },
+        {
+          "item": "neon_baton",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "symphony_of_lights_blinding",
+          "name": "Symphony of Lights Blinding",
+          "chance": 0.1,
+          "damage": [
+            5,
+            10
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 55,
+      "y": 25
+    },
+    {
+      "id": "mongkok",
+      "name": "Mong Kok Markets",
+      "terrain": [
+        "dense",
+        "urban"
+      ],
+      "adjacent": [
+        "tst",
+        "kowloon"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "dim_sum",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "crowd_crush",
+          "name": "Crowd Crush",
+          "chance": 0.14,
+          "damage": [
+            6,
+            12
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 70,
+      "y": 8
+    },
+    {
+      "id": "lan_kwai",
+      "name": "Lan Kwai Fong",
+      "terrain": [
+        "urban",
+        "dense"
+      ],
+      "adjacent": [
+        "victoria_harbour",
+        "the_peak",
+        "big_buddha"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "neon_baton",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "neon_sign_short_circuit",
+          "name": "Neon Sign Short Circuit",
+          "chance": 0.12,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 24,
+      "y": 66
+    },
+    {
+      "id": "big_buddha",
+      "name": "Tian Tan Buddha",
+      "terrain": [
+        "high-ground",
+        "open"
+      ],
+      "adjacent": [
+        "lan_kwai",
+        "victoria_harbour"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "dim_sum",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "mountain_fog_slip",
+          "name": "Mountain Fog Slip",
+          "chance": 0.1,
+          "damage": [
+            8,
+            14
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.08,
+          "hazard": 1.2
+        }
+      },
+      "x": 10,
+      "y": 88
+    },
+    {
+      "id": "mtr",
+      "name": "MTR Tunnels",
+      "terrain": [
+        "underground"
+      ],
+      "adjacent": [
+        "victoria_harbour",
+        "kowloon",
+        "tst"
+      ],
+      "lootTier": 2,
+      "loot": [
+        {
+          "item": "neon_baton",
+          "weight": 3
+        },
+        {
+          "item": "machete",
+          "weight": 2
+        },
+        {
+          "item": "spear",
+          "weight": 2
+        },
+        {
+          "item": "bow",
+          "weight": 2
+        },
+        {
+          "item": "vest",
+          "weight": 2
+        },
+        {
+          "item": "bandages",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "mind_the_gap",
+          "name": "Mind the Gap",
+          "chance": 0.1,
+          "damage": [
+            8,
+            15
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 76,
+      "y": 50
+    },
+    {
+      "id": "kowloon",
+      "name": "Kowloon Walled City Park",
+      "terrain": [
+        "dense",
+        "forest"
+      ],
+      "adjacent": [
+        "mongkok",
+        "mtr"
+      ],
+      "lootTier": 1,
+      "loot": [
+        {
+          "item": "dim_sum",
+          "weight": 3
+        },
+        {
+          "item": "stick",
+          "weight": 2
+        },
+        {
+          "item": "knife",
+          "weight": 2
+        },
+        {
+          "item": "pipe",
+          "weight": 2
+        },
+        {
+          "item": "slingshot",
+          "weight": 2
+        },
+        {
+          "item": "jacket",
+          "weight": 2
+        },
+        {
+          "item": "helmet",
+          "weight": 2
+        },
+        {
+          "item": "water",
+          "weight": 2
+        },
+        {
+          "item": "snack",
+          "weight": 2
+        }
+      ],
+      "hazards": [
+        {
+          "id": "typhoon_signal_8",
+          "name": "Typhoon Signal 8",
+          "chance": 0.08,
+          "damage": [
+            10,
+            18
+          ]
+        }
+      ],
+      "modifiers": {
+        "day": {
+          "ambush": 0.03,
+          "hazard": 1
+        },
+        "night": {
+          "ambush": 0.12,
+          "hazard": 1.2
+        }
+      },
+      "x": 88,
+      "y": 28
+    }
+  ]
+}
